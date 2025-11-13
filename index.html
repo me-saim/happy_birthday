@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Deepali's Magical Birthday</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <canvas id="confetti-canvas"></canvas>
+    <iframe
+      id="spotify-autoplay"
+      src="https://open.spotify.com/embed/track/0DDtxYWZ4sBShJz7q1ePdN?utm_source=generator&autoplay=1&theme=0"
+      width="0"
+      height="0"
+      style="position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none;"
+      allow="autoplay *; encrypted-media *; fullscreen; clipboard-write; picture-in-picture"
+      loading="lazy"
+      title="Birthday Melody"
+    ></iframe>
+    <div class="celebration-title" id="celebration-title" hidden>
+      Happy Birthday, Deepali!
+    </div>
+    <div class="floating-hearts" aria-hidden="true"></div>
+    <header class="hero" id="top">
+      <div class="hero__content">
+        <p class="hero__pretitle">Surprise!</p>
+        <h1 class="hero__title">
+          Happy Birthday, <span class="highlight">Deepali</span>!
+        </h1>
+        <p class="hero__subtitle">
+          Today we celebrate the brilliant, kind-hearted soul who brightens our
+          world with her smile.
+        </p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#love-notes">Unlock Your Surprises</a>
+          <a class="btn btn--ghost" href="#cake">Blow the Candle</a>
+        </div>
+      </div>
+      <div class="hero__overlay"></div>
+    </header>
+
+    <main>
+      <section class="love-notes" id="love-notes">
+        <h2>Little Notes for Your Big Heart</h2>
+        <div class="love-notes__grid">
+          <article class="note-card">
+            <div class="note-card__icon">💖</div>
+            <h3>You Radiate Joy</h3>
+            <p>
+              You bring life to every room you enter. Your laughter is the anthem
+              of our happiest moments.
+            </p>
+          </article>
+          <article class="note-card">
+            <div class="note-card__icon">🌸</div>
+            <h3>Graceful &amp; Strong</h3>
+            <p>
+              Deepali, your strength wrapped in gentleness inspires everyone
+              around you to dream bigger and stay kind.
+            </p>
+          </article>
+          <article class="note-card">
+            <div class="note-card__icon">🎨</div>
+            <h3>Creative Spark</h3>
+            <p>
+              Whether it’s your ideas or your style, your creativity paints our
+              days in the most beautiful colors.
+            </p>
+          </article>
+          <article class="note-card">
+            <div class="note-card__icon">🌟</div>
+            <h3>One-of-a-Kind</h3>
+            <p>
+              You are rare, radiant, and irresistible. Thank you for being
+              unapologetically and wonderfully you.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- <section class="cake" id="cake">
+        <div class="cake__scene" aria-label="A celebration cake" role="img">
+          <div class="cake__aura" aria-hidden="true"></div>
+          <div class="cake__stars">
+            <span class="cake__star cake__star--1" aria-hidden="true">✧</span>
+            <span class="cake__star cake__star--2" aria-hidden="true">✦</span>
+            <span class="cake__star cake__star--3" aria-hidden="true">✧</span>
+            <span class="cake__star cake__star--4" aria-hidden="true">✦</span>
+          </div>
+          <div class="cake__plate">
+            <div class="cake__glow" aria-hidden="true"></div>
+            <div class="cake__body">
+              <div class="cake__layer cake__layer--top"></div>
+              <div class="cake__layer cake__layer--middle"></div>
+              <div class="cake__layer cake__layer--bottom"></div>
+              <div class="cake__frosting"></div>
+              <div class="cake__sprinkle cake__sprinkle--1"></div>
+              <div class="cake__sprinkle cake__sprinkle--2"></div>
+              <div class="cake__sprinkle cake__sprinkle--3"></div>
+              <div class="cake__sprinkle cake__sprinkle--4"></div>
+              <div class="cake__sprinkle cake__sprinkle--5"></div>
+              <div class="cake__sprinkle cake__sprinkle--6"></div>
+              <div class="cake__candle" id="cake-candle">
+                <div class="candle__body"></div>
+                <div class="candle__wick"></div>
+                <div class="candle__flame" id="cake-flame" aria-hidden="true"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button class="cake__button" id="cake-blow" type="button" aria-pressed="false">
+          Blow!
+        </button>
+      </section> -->
+
+      <section class="wishes" id="wishes">
+        <h2>Messages from the Heart</h2>
+        <div class="wishes__carousel">
+          <button class="carousel__btn carousel__btn--prev" aria-label="Previous wish">
+            ‹
+          </button>
+          <div class="carousel__track">
+            <article class="wish-card">
+              <p>
+                "Deepali, you're the melody to our chaos. Keep shining and
+                sprinkling your kindness everywhere!"
+              </p>
+            </article>
+            <article class="wish-card">
+              <p>
+                "To the girl who makes ordinary moments magical — may this year
+                bring you dazzling adventures."
+              </p>
+            </article>
+            <article class="wish-card">
+              <p>
+                "You are loved, admired, and cherished beyond words. Happy
+                birthday, Deepali!"
+              </p>
+            </article>
+          </div>
+          <button class="carousel__btn carousel__btn--next" aria-label="Next wish">
+            ›
+          </button>
+        </div>
+      </section>
+
+      <section class="playlist" id="playlist">
+        <h2>Your Happy Vibes Playlist</h2>
+        <p>Hit play and let the celebrations groove on!</p>
+        <div class="playlist__embed">
+          <iframe
+            src="https://open.spotify.com/embed/playlist/37i9dQZF1DX8Uebhn9wzrS?utm_source=generator&autoplay=1"
+            width="100%"
+            height="380"
+            frameborder="0"
+            allowfullscreen=""
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+            loading="lazy"
+          ></iframe>
+        </div>
+      </section>
+
+      <section class="surprise" id="surprise">
+        <h2>A Little Treasure Hunt</h2>
+        <p>
+          Click the shimmering stars to reveal tiny surprises curated just for
+          you.
+        </p>
+        <div class="surprise__grid" id="surprise-grid">
+          <button class="surprise__star" data-message="Your smile is the spark that lights every celebration.">
+            ✧
+          </button>
+          <button class="surprise__star" data-message="You deserve every bouquet in the world, Deepali!">✧</button>
+          <button class="surprise__star" data-message="Here's to countless adventures and heartfelt memories ahead.">
+            ✧
+          </button>
+          <button class="surprise__star" data-message="Keep shining like the rare gem you are.">✧</button>
+          <button class="surprise__star" data-message="Wishing you a year filled with love, laughter, and surprise getaways!">
+            ✧
+          </button>
+        </div>
+        <div class="surprise__message" id="surprise-message" aria-live="polite"></div>
+      </section>
+
+      <section class="gratitude" id="gratitude">
+        <h2>Just for You, Deepali</h2>
+        <p>
+          Thank you for being the friend who listens, laughs, and lifts everyone
+          higher. Today we celebrate the masterpiece that is you.
+        </p>
+        <a class="btn btn--ghost" href="#top">Back to the Stars ↑</a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Crafted with endless love for Deepali's birthday.</p>
+    </footer>
+
+    <div class="modal" id="modal" aria-hidden="true" role="dialog">
+      <div class="modal__overlay" id="modal-overlay"></div>
+      <div class="modal__content" role="document">
+        <button class="modal__close" id="modal-close" aria-label="Close surprise">
+          ×
+        </button>
+        <div class="modal__body" id="modal-body"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
+
